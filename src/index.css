@@ -1,19 +1,39 @@
 @import "tailwindcss";
 
 @theme {
+  /* Dark palette */
   --color-dark-950: #050505;
   --color-dark-900: #0a0a0a;
   --color-dark-800: #121212;
   --color-dark-700: #1a1a1a;
   --color-dark-600: #222222;
   --color-dark-500: #2a2a2a;
+
+  /* Primary accent — teal (kept) */
   --color-accent-400: #2dd4bf;
   --color-accent-500: #14b8a6;
   --color-accent-600: #0d9488;
   --color-accent-300: #5eead4;
+
+  /* Secondary accent — violet */
+  --color-secondary-300: #c4b5fd;
+  --color-secondary-400: #a78bfa;
+  --color-secondary-500: #8b5cf6;
+  --color-secondary-600: #7c3aed;
+
+  /* Navy tones for Contact */
+  --color-navy-900: #0c1222;
+  --color-navy-950: #070d1a;
+
+  /* Glass tokens */
   --color-glass: rgba(255, 255, 255, 0.04);
   --color-glass-border: rgba(255, 255, 255, 0.08);
   --color-glass-hover: rgba(255, 255, 255, 0.08);
+
+  /* Animations */
+  --animate-fade-in-up: fade-in-up 0.7s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  --animate-underline-grow: underline-grow 1.2s cubic-bezier(0.16, 1, 0.3, 1) 0.5s forwards;
+  --animate-scroll-bounce: scroll-bounce 2s ease-in-out infinite;
 }
 
 html {
@@ -22,4 +42,66 @@ html {
 
 body {
   @apply bg-dark-950 text-white antialiased;
+}
+
+/* ── Keyframes ── */
+@keyframes fade-in-up {
+  from {
+    opacity: 0;
+    transform: translateY(28px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes underline-grow {
+  from {
+    transform: scaleX(0);
+  }
+
+  to {
+    transform: scaleX(1);
+  }
+}
+
+@keyframes scroll-bounce {
+
+  0%,
+  100% {
+    transform: translateY(0);
+    opacity: 0.6;
+  }
+
+  50% {
+    transform: translateY(10px);
+    opacity: 1;
+  }
+}
+
+/* ── Scroll-reveal utility ── */
+.reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1),
+    transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ── Section divider ── */
+.section-divider {
+  height: 1px;
+  background: linear-gradient(90deg,
+      transparent 0%,
+      rgba(45, 212, 191, 0.25) 30%,
+      rgba(167, 139, 250, 0.2) 70%,
+      transparent 100%);
+  margin: 0 auto;
+  max-width: 600px;
 }

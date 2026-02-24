@@ -1,0 +1,182 @@
+🖋 Pen to Podium – Research Paper Presentation
+From research documentation to confident delivery — transform your ideas into impactful presentations.
+Pen to Podium is a formal technical paper presentation event where students showcase research, innovation, and analytical thinking before an expert jury panel.
+Participants may present any original research paper, review paper, or project-based technical study from any engineering or technology domain.
+Prior publication is optional. Both published and unpublished works are accepted, provided the content is authentic and well-structured.
+________________________________________
+📄 Paper Guidelines
+•	Any original research or technical study allowed
+•	IEEE format preferred (not mandatory)
+•	Proper citations and references required
+•	Plagiarism leads to immediate disqualification
+•	Participants must carry both soft copy (PPT) and research paper
+________________________________________
+👥 Participation
+•	Individual or Team (2–3 members)
+•	One member must present
+•	All members must be prepared for Q&A
+________________________________________
+🎤 Presentation Format
+•	5–10 minutes presentation
+•	Followed by jury Q&A
+•	PPT must clearly include:
+o	Problem Statement
+o	Methodology
+o	Implementation / Analysis
+o	Results
+o	Conclusion & Future Scope
+Presentation slots will be strictly timed.
+
+venue:F-22
+________________________________________
+🧠 Evaluation Criteria
+•	Technical depth
+•	Originality
+•	Clarity of explanation
+•	Practical relevance
+•	Q&A performance
+Certificates for all participants. Prizes for top performers.
+________________________________________
+🎨 Picture to Poster – AI Creativity Challenge
+Think fast. Create smart. Present confidently.
+An individual AI-powered challenge testing creativity, prompt engineering, and presentation skills under time pressure.
+A common image will be displayed to all participants. Using AI tools, participants must reinterpret it into a meaningful poster.
+This event evaluates interpretation — not copying.
+________________________________________
+👤 Participation
+•	Individual only
+•	Participants must bring laptops
+•	Internet allowed only for AI tools
+________________________________________
+⏳ Round Structure
+🔹 Round 1 – Create & Present
+•	10 minutes to generate poster using AI
+•	Immediate short presentation
+•	Top performers advance
+Evaluates:
+•	Instant creativity
+•	Prompt engineering
+•	Time management
+•	Spontaneous speaking
+________________________________________
+🔹 Round 2 – Final Showdown
+•	New image revealed
+•	5-minute structured presentation
+•	Jury interaction
+Evaluates:
+•	Concept depth
+•	Clarity
+•	Creative reasoning
+•	Confidence
+________________________________________
+🛠 Tools Allowed
+•	Any AI tools permitted
+•	Core visual must be generated within allotted time
+________________________________________
+🧠 Judging Criteria
+•	Creativity
+•	Effective AI usage
+•	Visual storytelling
+•	Presentation clarity
+•	Jury response
+Prizes and recognition for winners.
+
+
+venue:F-26
+________________________________________
+🎯 DesignX – UI/UX Design Challenge
+Where ideas meet interface. Design. Define. Deliver.
+A team-based UI/UX competition focused on designing a complete digital product experience — without coding.
+Participants must design a Mobile + Web full-stack website concept for any open topic.
+________________________________________
+👥 Participation
+•	Team size: 2–4
+•	Open topic
+•	Design created prior to event
+•	Original work only (no copied templates)
+________________________________________
+🖥 Requirements
+•	Minimum 3 screens
+•	Clear workflow / user journey
+•	Consistent design system
+•	Visual hierarchy maintained
+Tools allowed:
+Figma, Framer, Canva, Adobe XD, or any UI/UX tool.
+________________________________________
+🧠 Presentation Must Include
+•	Problem statement
+•	Target users
+•	Workflow
+•	Design principles used
+•	Tools used
+•	Key features
+Presentation: 5 minutes + jury interaction.
+________________________________________
+🏆 Evaluation
+•	UI aesthetics
+•	UX clarity
+•	Innovation
+•	Feasibility
+•	Design consistency
+•	Presentation confidence
+Certificates and prizes for top teams.
+
+venue:F-23
+________________________________________
+💻 Code Repair – Debugging Challenge
+Find it. Fix it. Prove your logic.
+A competitive debugging event testing participants’ ability to identify and correct errors under time constraints.
+No compilers. No devices. Only logical analysis.
+________________________________________
+🧑‍💻 Participation
+•	Individual
+•	Choose Java or Python
+•	5 different sets available per language
+________________________________________
+⏳ Round Structure
+🔹 Round 1
+•	5 code snippets
+•	Beginner to Medium difficulty
+•	30 minutes
+•	Rewrite corrected code clearly
+Top scorers qualify.
+________________________________________
+🔹 Round 2
+•	3 code snippets
+•	Medium to Difficult
+•	Advanced traps and edge cases
+________________________________________
+🧠 Error Types
+•	Syntax errors
+•	Logical mistakes
+•	Runtime errors
+•	Operator precedence issues
+•	Loop/condition errors
+•	Scope mistakes
+•	Edge cases
+________________________________________
+📋 Rules
+•	No electronic devices
+•	Paper-based answers only
+•	Clear and legible writing required
+•	Partial marking possible
+________________________________________
+🏆 Evaluation
+•	Accuracy
+•	Logical correctness
+•	Code completeness
+•	Attention to detail
+
+
+venue:S-11
+________________________________________
+🎉 Surprise Fun Activities
+Because a tech fest shouldn’t be all code and no chaos.
+Exciting surprise fun activities will be revealed live during the fest.
+Designed to:
+•	Boost energy
+•	Encourage interaction
+•	Add spontaneous competition
+No preparation required.
+Spot prizes and instant rewards await.
+Stay alert.
